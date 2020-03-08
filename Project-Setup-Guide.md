@@ -1,5 +1,3 @@
-**# Installation Guide**
-
 # Repository cloning:
 ```bash
 https://github.com/nandakishore323/E-Marketplace-2.git
