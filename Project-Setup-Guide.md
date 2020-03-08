@@ -2,11 +2,7 @@
 
 # Repository cloning:
 ```bash
-git clone https://<your_username>@git.iris.nitk.ac.in/IRIS-NITK/IRIS.git
-```
-Example:
-```bash
-git clone https://akshayrevankar@git.iris.nitk.ac.in/IRIS-NITK/IRIS.git
+https://github.com/nandakishore323/E-Marketplace-2.git
 ```
 
 # Ruby setup
